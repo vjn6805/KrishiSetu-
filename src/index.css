@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* KrishiSetu Agricultural Design System - Earthy, Natural Colors */
+
+@layer base {
+  :root {
+    /* Core agricultural theme - Light mode */
+    --background: 45 20% 98%;
+    --foreground: 25 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 15% 15%;
+
+    /* Primary - Fresh Green (Agriculture) */
+    --primary: 120 45% 35%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 120 45% 25%;
+    
+    /* Secondary - Warm Earth Brown */
+    --secondary: 25 30% 85%;
+    --secondary-foreground: 25 15% 25%;
+    
+    /* Accent - Golden Harvest */
+    --accent: 45 85% 65%;
+    --accent-foreground: 25 15% 15%;
+    
+    /* Muted earth tones */
+    --muted: 25 15% 94%;
+    --muted-foreground: 25 8% 45%;
+
+    /* Success - Crop Growth Green */
+    --success: 120 60% 40%;
+    --success-foreground: 0 0% 98%;
+    
+    /* Warning - Harvest Gold */
+    --warning: 45 90% 55%;
+    --warning-foreground: 25 15% 15%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 25 15% 88%;
+    --input: 25 15% 94%;
+    --ring: 120 45% 35%;
+
+    --radius: 0.75rem;
+    
+    /* Custom gradients */
+    --gradient-earth: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    --gradient-harvest: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--warning)));
+    --gradient-field: linear-gradient(180deg, hsl(120 30% 95%), hsl(45 40% 92%));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(var(--primary) / 0.1);
+    --shadow-crop: 0 8px 32px hsl(var(--accent) / 0.2);
+    
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Agricultural Dark Mode (Evening Fields) */
+    --background: 25 25% 8%;
+    --foreground: 45 15% 90%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 45 15% 90%;
+
+    --popover: 25 20% 12%;
+    --popover-foreground: 45 15% 90%;
+
+    --primary: 120 50% 55%;
+    --primary-foreground: 25 25% 8%;
+
+    --secondary: 25 15% 18%;
+    --secondary-foreground: 45 15% 90%;
+
+    --muted: 25 15% 15%;
+    --muted-foreground: 45 8% 65%;
+
+    --accent: 45 80% 60%;
+    --accent-foreground: 25 25% 8%;
+
+    --success: 120 55% 45%;
+    --success-foreground: 25 25% 8%;
+
+    --warning: 45 85% 50%;
+    --warning-foreground: 25 25% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 45 15% 90%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 18%;
+    --ring: 120 50% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Agricultural utility classes */
+  .gradient-earth {
+    background: var(--gradient-earth);
+  }
+  
+  .gradient-harvest {
+    background: var(--gradient-harvest);
+  }
+  
+  .gradient-field {
+    background: var(--gradient-field);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-crop {
+    box-shadow: var(--shadow-crop);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
